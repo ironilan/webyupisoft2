@@ -1,0 +1,125 @@
+{
+  "services": [
+    {
+      "id": "web",
+      "icon": "Globe",
+      "title": "Desarrollo Web",
+      "description": "Aplicaciones web modernas y responsivas utilizando las últimas tecnologías como React, Next.js y TypeScript.",
+      "features": [
+        "Aplicaciones web responsivas y modernas",
+        "Desarrollo con React, Next.js y TypeScript",
+        "Optimización SEO y rendimiento",
+        "Integración con APIs y servicios externos",
+        "Diseño UX/UI profesional",
+        "Testing automatizado y control de calidad"
+      ],
+      "technologies": ["React", "Next.js", "TypeScript", "Tailwind CSS", "Node.js"],
+      "pricing": "Desde $2,500",
+      "timeline": "4-8 semanas"
+    },
+    {
+      "id": "mobile",
+      "icon": "Smartphone",
+      "title": "Aplicaciones Móviles",
+      "description": "Desarrollo de aplicaciones móviles nativas e híbridas para iOS y Android con experiencias excepcionales.",
+      "features": [
+        "Apps nativas para iOS y Android",
+        "Desarrollo híbrido con React Native",
+        "Integración con servicios en la nube",
+        "Push notifications y analytics",
+        "Publicación en App Store y Google Play",
+        "Mantenimiento y actualizaciones"
+      ],
+      "technologies": ["React Native", "Flutter", "Swift", "Kotlin", "Firebase"],
+      "pricing": "Desde $4,000",
+      "timeline": "6-12 semanas"
+    },
+    {
+      "id": "custom",
+      "icon": "Code",
+      "title": "Software Personalizado",
+      "description": "Soluciones de software a medida para automatizar procesos y optimizar operaciones empresariales.",
+      "features": [
+        "Análisis de requerimientos detallado",
+        "Arquitectura escalable y robusta",
+        "Integración con sistemas existentes",
+        "Automatización de procesos de negocio",
+        "Reportes y dashboards ejecutivos",
+        "Capacitación y documentación completa"
+      ],
+      "technologies": ["Python", "Java", ".NET", "PostgreSQL", "Docker"],
+      "pricing": "Desde $5,000",
+      "timeline": "8-16 semanas"
+    },
+    {
+      "id": "backend",
+      "icon": "Database",
+      "title": "Backend & APIs",
+      "description": "Desarrollo de backends robustos y APIs escalables con tecnologías como Node.js, Python y PostgreSQL.",
+      "features": [
+        "APIs RESTful y GraphQL",
+        "Arquitectura de microservicios",
+        "Bases de datos optimizadas",
+        "Autenticación y autorización segura",
+        "Documentación técnica completa",
+        "Monitoreo y logging avanzado"
+      ],
+      "technologies": ["Node.js", "Python", "PostgreSQL", "MongoDB", "Redis"],
+      "pricing": "Desde $3,000",
+      "timeline": "4-10 semanas"
+    },
+    {
+      "id": "cloud",
+      "icon": "Cloud",
+      "title": "Cloud & DevOps",
+      "description": "Despliegue y gestión en la nube con prácticas DevOps para garantizar alta disponibilidad.",
+      "features": [
+        "Migración a la nube (AWS, Azure, GCP)",
+        "Configuración de CI/CD pipelines",
+        "Containerización con Docker y Kubernetes",
+        "Monitoreo y alertas automatizadas",
+        "Backup y recuperación de desastres",
+        "Optimización de costos en la nube"
+      ],
+      "technologies": ["AWS", "Azure", "Docker", "Kubernetes", "Terraform"],
+      "pricing": "Desde $2,000",
+      "timeline": "2-6 semanas"
+    },
+    {
+      "id": "security",
+      "icon": "Shield",
+      "title": "Ciberseguridad",
+      "description": "Implementación de medidas de seguridad avanzadas para proteger datos y sistemas críticos.",
+      "features": [
+        "Auditorías de seguridad completas",
+        "Penetration testing y vulnerability assessment",
+        "Implementación de protocolos de seguridad",
+        "Cumplimiento normativo (GDPR, SOX, etc.)",
+        "Capacitación en seguridad para equipos",
+        "Monitoreo continuo de amenazas"
+      ],
+      "technologies": ["OWASP", "SSL/TLS", "OAuth", "JWT", "Encryption"],
+      "pricing": "Desde $3,500",
+      "timeline": "3-8 semanas"
+    },
+    {
+      "id": "hosting",
+      "icon": "Database",
+      "title": "Hosting & Almacenamiento",
+      "description": "Servicios de hosting confiable y almacenamiento seguro para tus aplicaciones y datos empresariales.",
+      "features": [
+        "Hosting web optimizado y rápido",
+        "Almacenamiento en la nube seguro",
+        "Backup automático diario",
+        "SSL certificado incluido",
+        "Soporte técnico 24/7",
+        "Panel de control intuitivo",
+        "Escalabilidad según demanda",
+        "Monitoreo de uptime continuo"
+      ],
+      "technologies": ["Linux", "Apache/Nginx", "MySQL", "SSD Storage", "CDN"],
+      "pricing": "Desde $5/mes",
+      "timeline": "1-2 días"
+    }
+  ]
+}

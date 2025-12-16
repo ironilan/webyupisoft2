@@ -1,0 +1,160 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "E-Commerce Platform",
+      "description": "Plataforma completa de comercio electrónico con panel de administración, pasarela de pagos y gestión de inventario.",
+      "image": "https://images.pexels.com/photos/3184360/pexels-photo-3184360.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "category": "web",
+      "technologies": ["React", "Node.js", "MongoDB", "Stripe", "AWS"],
+      "client": "TechCommerce S.A.",
+      "duration": "4 meses",
+      "team": "5 desarrolladores",
+      "features": [
+        "Catálogo de productos dinámico",
+        "Carrito de compras avanzado",
+        "Panel de administración completo",
+        "Integración con múltiples pasarelas de pago",
+        "Sistema de inventario en tiempo real",
+        "Reportes y analytics detallados"
+      ],
+      "results": [
+        "Aumento del 300% en ventas online",
+        "Reducción del 50% en tiempo de gestión",
+        "Mejora del 85% en experiencia del usuario"
+      ],
+      "liveUrl": "#",
+      "githubUrl": "#"
+    },
+    {
+      "id": 2,
+      "title": "Task Management App",
+      "description": "Aplicación móvil para gestión de tareas con sincronización en tiempo real y colaboración en equipo.",
+      "image": "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "category": "mobile",
+      "technologies": ["React Native", "Firebase", "Redux", "Push Notifications"],
+      "client": "ProductivityCorp",
+      "duration": "3 meses",
+      "team": "3 desarrolladores",
+      "features": [
+        "Gestión de tareas y proyectos",
+        "Colaboración en tiempo real",
+        "Notificaciones push inteligentes",
+        "Sincronización offline",
+        "Reportes de productividad",
+        "Integración con calendarios"
+      ],
+      "results": [
+        "Incremento del 40% en productividad del equipo",
+        "95% de satisfacción de usuarios",
+        "Reducción del 60% en reuniones de seguimiento"
+      ],
+      "liveUrl": "#",
+      "githubUrl": "#"
+    },
+    {
+      "id": 3,
+      "title": "CRM System",
+      "description": "Sistema de gestión de relaciones con clientes para empresas medianas con automatización de procesos.",
+      "image": "https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "category": "enterprise",
+      "technologies": ["Vue.js", "Python", "PostgreSQL", "Docker", "Redis"],
+      "client": "SalesForce Pro",
+      "duration": "6 meses",
+      "team": "7 desarrolladores",
+      "features": [
+        "Gestión completa de leads y oportunidades",
+        "Automatización de workflows",
+        "Dashboard ejecutivo con KPIs",
+        "Integración con email marketing",
+        "Reportes avanzados y forecasting",
+        "API para integraciones externas"
+      ],
+      "results": [
+        "Aumento del 250% en conversión de leads",
+        "Reducción del 70% en tiempo de seguimiento",
+        "ROI del 400% en el primer año"
+      ],
+      "liveUrl": "#",
+      "githubUrl": "#"
+    },
+    {
+      "id": 4,
+      "title": "Learning Management System",
+      "description": "Plataforma educativa con videos, quizzes, seguimiento de progreso y certificaciones.",
+      "image": "https://images.pexels.com/photos/3184339/pexels-photo-3184339.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "category": "web",
+      "technologies": ["Next.js", "Express", "MySQL", "AWS", "WebRTC"],
+      "client": "EduTech Solutions",
+      "duration": "5 meses",
+      "team": "6 desarrolladores",
+      "features": [
+        "Plataforma de cursos online",
+        "Sistema de evaluaciones y certificaciones",
+        "Videoconferencias integradas",
+        "Seguimiento de progreso detallado",
+        "Foros de discusión",
+        "Gamificación y badges"
+      ],
+      "results": [
+        "Incremento del 180% en engagement",
+        "92% de tasa de finalización de cursos",
+        "Reducción del 80% en costos de capacitación"
+      ],
+      "liveUrl": "#",
+      "githubUrl": "#"
+    },
+    {
+      "id": 5,
+      "title": "IoT Dashboard",
+      "description": "Dashboard para monitoreo y control de dispositivos IoT en tiempo real con alertas inteligentes.",
+      "image": "https://images.pexels.com/photos/3184287/pexels-photo-3184287.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "category": "enterprise",
+      "technologies": ["Angular", "Node.js", "InfluxDB", "WebSocket", "MQTT"],
+      "client": "SmartFactory Inc.",
+      "duration": "4 meses",
+      "team": "4 desarrolladores",
+      "features": [
+        "Monitoreo en tiempo real de sensores",
+        "Alertas y notificaciones automáticas",
+        "Visualización de datos históricos",
+        "Control remoto de dispositivos",
+        "Reportes de eficiencia energética",
+        "Integración con sistemas ERP"
+      ],
+      "results": [
+        "Reducción del 35% en costos operativos",
+        "Mejora del 50% en eficiencia energética",
+        "Prevención del 90% de fallas críticas"
+      ],
+      "liveUrl": "#",
+      "githubUrl": "#"
+    },
+    {
+      "id": 6,
+      "title": "Fitness Tracker",
+      "description": "App móvil para seguimiento de ejercicios, planes nutricionales y comunidad fitness.",
+      "image": "https://images.pexels.com/photos/3184338/pexels-photo-3184338.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "category": "mobile",
+      "technologies": ["Flutter", "Firebase", "HealthKit", "Google Fit"],
+      "client": "FitLife App",
+      "duration": "3 meses",
+      "team": "4 desarrolladores",
+      "features": [
+        "Seguimiento de actividad física",
+        "Planes de entrenamiento personalizados",
+        "Contador de calorías y nutrición",
+        "Comunidad y desafíos",
+        "Integración con wearables",
+        "Coach virtual con IA"
+      ],
+      "results": [
+        "Incremento del 200% en retención de usuarios",
+        "4.8 estrellas en app stores",
+        "Crecimiento del 150% en usuarios activos"
+      ],
+      "liveUrl": "#",
+      "githubUrl": "#"
+    }
+  ]
+}

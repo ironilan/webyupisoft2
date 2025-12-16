@@ -1,0 +1,38 @@
+{
+  "company": {
+    "name": "YupiSoft",
+    "tagline": "Transformamos Ideas en Código",
+    "description": "Creamos soluciones de software innovadoras que impulsan el crecimiento de tu negocio. Desde aplicaciones web hasta sistemas empresariales complejos.",
+    "email": "contacto@yupisoft.lat",
+    "phones": {
+      "primary": "+51 972 843 376",
+      "secondary": "+51 976 377 923"
+    },
+    "location": "Lima, Perú",
+    "website": "https://yupisoft.lat",
+    "social": {
+      "facebook": "https://facebook.com/yupisoft",
+      "instagram": "https://instagram.com/yupisoft", 
+      "linkedin": "https://linkedin.com/company/yupisoft",
+      "tiktok": "https://tiktok.com/@yupisoft"
+    },
+    "stats": {
+      "projects": "500+",
+      "clients": "50+",
+      "experience": "5+",
+      "satisfaction": "98%"
+    }
+  },
+  "founder": {
+    "name": "Ing. Ilan Alexis Valdez Vasquez",
+    "role": "Fundador & CEO",
+    "image": "https://images.pexels.com/photos/3777931/pexels-photo-3777931.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "bio": "Más de 10 años en desarrollo de software. Actualmente Ingeniero Desarrollador de Soluciones en la Universidad Cayetano Heredia. Especialista en gestión de procesos, bases de datos y desarrollo de aplicaciones.",
+    "skills": ["Desarrollo de Software", "Gestión de Procesos", "Base de Datos", "Arquitectura de Soluciones"],
+    "social": {
+      "linkedin": "https://www.linkedin.com/in/alexisvaldezv/",
+      "twitter": "#",
+      "github": "#"
+    }
+  }
+}

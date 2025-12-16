@@ -1,0 +1,148 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Sistema de Ventas con Inventario",
+      "subtitle": "VentasPro",
+      "description": "Solución completa para gestionar ventas, inventario y reportes en tiempo real. Ideal para comercios y distribuidoras.",
+      "icon": "ShoppingCart",
+      "image": "https://images.pexels.com/photos/3184360/pexels-photo-3184360.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "features": [
+        "Control de inventario en tiempo real",
+        "Punto de venta (POS) intuitivo",
+        "Gestión de proveedores y clientes",
+        "Reportes y análisis de ventas",
+        "Alertas de stock mínimo",
+        "Múltiples métodos de pago",
+        "Códigos de barras y QR",
+        "Dashboard ejecutivo",
+        "Facturación electrónica integrada",
+        "Gestión de usuarios y permisos",
+        "Backup automático de datos",
+        "Soporte técnico 24/7"
+      ],
+      "benefits": [
+        "Reduce errores de inventario en 95%",
+        "Aumenta velocidad de ventas 3x",
+        "Reportes automáticos diarios",
+        "ROI del 300% en el primer año"
+      ],
+      "pricing": "Desde $299/mes",
+      "modules": [
+        "Módulo de Ventas",
+        "Módulo de Inventario",
+        "Módulo de Reportes",
+        "Módulo de Clientes",
+        "Módulo de Proveedores"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Sistema de Reservas",
+      "subtitle": "ReservaPro",
+      "description": "Plataforma integral para gestionar reservas, citas y disponibilidad. Perfecto para hoteles, restaurantes y servicios.",
+      "icon": "Calendar",
+      "image": "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "features": [
+        "Calendario de disponibilidad",
+        "Reservas online 24/7",
+        "Confirmaciones automáticas",
+        "Gestión de recursos y salas",
+        "Notificaciones por email/SMS",
+        "Panel de administración",
+        "Integración con pagos",
+        "Reportes de ocupación",
+        "Check-in/Check-out digital",
+        "Gestión de tarifas dinámicas",
+        "Portal del cliente",
+        "Integración con redes sociales"
+      ],
+      "benefits": [
+        "Aumenta reservas online 250%",
+        "Reduce cancelaciones 40%",
+        "Automatiza confirmaciones",
+        "Mejora satisfacción del cliente 85%"
+      ],
+      "pricing": "Desde $199/mes",
+      "modules": [
+        "Módulo de Reservas",
+        "Módulo de Calendario",
+        "Módulo de Pagos",
+        "Módulo de Clientes",
+        "Módulo de Reportes"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Catálogo de Productos con Pedidos",
+      "subtitle": "CatalogoPro",
+      "description": "E-commerce completo con catálogo digital, carrito de compras y gestión de pedidos para ventas B2B y B2C.",
+      "icon": "Package",
+      "image": "https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "features": [
+        "Catálogo digital interactivo",
+        "Carrito de compras avanzado",
+        "Gestión de pedidos completa",
+        "Múltiples categorías y filtros",
+        "Galería de imágenes HD",
+        "Precios por cliente/mayorista",
+        "Estados de pedido en tiempo real",
+        "Integración con logística",
+        "Sistema de descuentos y promociones",
+        "Wishlist y favoritos",
+        "Comparador de productos",
+        "Reviews y calificaciones"
+      ],
+      "benefits": [
+        "Incrementa ventas online 300%",
+        "Reduce tiempo de pedidos 60%",
+        "Mejora experiencia del cliente",
+        "Automatiza proceso de ventas"
+      ],
+      "pricing": "Desde $399/mes",
+      "modules": [
+        "Módulo de Catálogo",
+        "Módulo de Pedidos",
+        "Módulo de Clientes",
+        "Módulo de Pagos",
+        "Módulo de Logística"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Facturación Electrónica",
+      "subtitle": "FacturaPro",
+      "description": "Sistema completo de facturación electrónica cumpliendo con normativas fiscales. Integrable con otros sistemas.",
+      "icon": "FileText",
+      "image": "https://images.pexels.com/photos/3184339/pexels-photo-3184339.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "features": [
+        "Facturación electrónica certificada",
+        "Cumplimiento normativo fiscal",
+        "Timbrado automático",
+        "Gestión de clientes y productos",
+        "Reportes fiscales automáticos",
+        "Integración con contabilidad",
+        "Envío automático por email",
+        "Portal del cliente",
+        "Notas de crédito y débito",
+        "Comprobantes de retención",
+        "Guías de remisión",
+        "Reportes para SUNAT"
+      ],
+      "benefits": [
+        "Cumplimiento fiscal 100%",
+        "Reduce tiempo de facturación 80%",
+        "Elimina errores manuales",
+        "Ahorra costos operativos 50%"
+      ],
+      "pricing": "Desde $149/mes",
+      "modules": [
+        "Módulo de Facturación",
+        "Módulo de Clientes",
+        "Módulo de Productos",
+        "Módulo de Reportes",
+        "Módulo de Configuración"
+      ]
+    }
+  ]
+}
